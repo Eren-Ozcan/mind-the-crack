@@ -44,17 +44,10 @@ target checks report OK.
 `AudioSettings.dspTime` + `AudioSource.PlayScheduled`. Unity UI Button is
 never used for rhythm input (its callback fires on release, not on press).
 
-### 4. Store assets never enter this repo
+### 4. Store assets and ads
 
-Local: `docs/store-assets-originals/` (gitignored). Permanent: private
-`Eren-Ozcan/pictures` repo under `pictures/mind-the-crack/`.
-
-### 5. Account verification
-
-Before opening the Google/Play Console/AdMob/Firebase consoles, verify the
-active account. Expected account: `yilkgamesstudio@gmail.com`. URLs and
-pitfalls: `C:\Projects\pictures\STUDIO.md`. Read
-`C:\Projects\pictures\ADS_POLICY.md` before adding an ad placement.
+Pictures repo folder: `pictures/mind-the-crack/`. Read
+`C:\Projects\kb\studio\ADS_POLICY.md` before adding an ad placement.
 
 ## Folder layout
 
