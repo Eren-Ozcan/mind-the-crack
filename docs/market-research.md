@@ -117,7 +117,7 @@ impressions a day), an AppLovin MAX comparison is done; not now.
 
 | Risk | Impact | Mitigation |
 | --- | --- | --- |
-| Android audio latency (0.01–0.2 s by device) breaks the rhythm | The game feels "unfair", D1 collapses | `AudioSettings.dspTime` + `PlayScheduled`, DSP buffer = Best latency, calibration screen on first launch, manual offset in settings |
+| Android audio latency (0.01–0.2 s by device) breaks the rhythm | The game feels "unfair", D1 collapses | `AudioSettings.dspTime` + `PlayScheduled`, DSP buffer = Best latency, silent offset estimate in the first run plus an optional calibration offer (`onboarding.md` §4), manual offset in settings |
 | Rhythm + placement together are hard, exceeding the hypercasual threshold | Steep learning curve, early quitting | Very wide timing window and no death (stumble) in the first 3 runs, tightening afterwards |
 | Steppy Pants' shadow | Perceived as a "copy" | The difference in feel (crisp control, rhythm, punishment animations) must read in the first screenshot |
 | Procedural generation produces unsolvable sequences | Unfair death | Generation runs in reverse: pick a valid step sequence first, lay the slabs out around it (see design document) |

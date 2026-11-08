@@ -48,11 +48,13 @@ by pressing on the beat".
       Validate Generator` menu or `-executeMethod`.
 - [ ] URP setup (the project opened via CLI came with the Built-in
       pipeline; materials fall back to the Standard shader for now).
-- [ ] On-phone test (APK) and a 10 person playability session.
+- [x] On-phone test (APK): first device round on 2026-09-22
+      (`device-test-log.md`).
+- [ ] 10 person playability session.
 
-**Gate criterion:** Eren + at least 3 people play on a phone and do not
-put it down for 5 minutes. If they do, the core mechanic is fixed; Phase 1
-does not start.
+**Gate criterion:** at least 6 out of 10 people play on a phone and do not
+put it down for 5 minutes (`test-plan.md`, Phase 0 gate). If fewer do, the
+core mechanic is fixed; Phase 1 does not start.
 
 ### Phase 1 — Core systems (2–3 weeks)
 
@@ -202,6 +204,6 @@ deferred to the end of Phase 2.
   `Eren-Ozcan/pictures` repo under `pictures/mind-the-crack/`.
 - Before opening the Google/Play/AdMob/Firebase consoles, the active account
   is verified; the expected account is `yilkgamesstudio@gmail.com`. URLs
-  and pitfalls: `C:\Projects\pictures\STUDIO.md`.
-- Before adding an ad placement, `C:\Projects\pictures\ADS_POLICY.md` is
+  and pitfalls: `C:\Projects\kb\studio\STUDIO.md`.
+- Before adding an ad placement, `C:\Projects\kb\studio\ADS_POLICY.md` is
   read.

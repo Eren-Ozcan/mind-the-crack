@@ -244,8 +244,9 @@ local obstacle unlock.
 | Tokyo | Narrow regular tiles | Pedestrian flow | 3.4× | v1.2 |
 | Paris | Hexagonal tile | Café table | 5.0× | v1.2 |
 
-Move condition: X total metres in that city + a certain level in the
-upgrade tree. The multiplier grows exponentially (×1.5), so every move is
+Move condition: 28 of the 40 upgrade-tree levels in that city, with no
+distance requirement (`economy.md` §5; the distance gate was tried and
+rejected, §7). The multiplier grows exponentially (×1.5), so every move is
 noticeably faster than the previous one — the same logic as Hooked Inc's
 ocean regions.
 
@@ -374,7 +375,7 @@ progression. The total number of rewarded placements must not exceed 5 —
 beyond that the game turns into ad clicking and the `ADS_POLICY.md` limits
 are strained.
 
-The studio's binding ad rules in `C:\Projects\pictures\ADS_POLICY.md` must
+The studio's binding ad rules in `C:\Projects\kb\studio\ADS_POLICY.md` must
 be read — the table here cannot contradict it.
 
 ---
