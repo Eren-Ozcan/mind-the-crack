@@ -4,6 +4,13 @@ Hypercasual timing/arcade game. Walk a character along the sidewalk to the
 beat of the music and get as far as possible without stepping on the lines
 between the slabs. Unity 6, Android (no iOS in v1.0).
 
+## Vision (summary; full text in docs/VISION.md)
+Pillars, in priority order: 1) Fair, crisp control 2) Skill is the progress 3) Instantly readable 4) Funny failure 5) One more run
+Never: "rhythm game" positioning; upgrades that ease timing; licensed songs; text tutorial; distance-gated prestige.
+Read docs/VISION.md before designing a new feature or a pillar-related change.
+Stop and ask the user when a task conflicts with a firm item or the Never list.
+Never edit VISION.md without the user's approval; update this summary in the same step.
+
 ## Documents — read these first
 
 | File | Contents |
